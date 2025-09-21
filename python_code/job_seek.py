@@ -154,15 +154,13 @@ class Job_seeks:
 
                         return "login_success" , username
 
-                        break
-
                     else :
 
                         count += 1
 
                         print(F"\nInvalid password !! {3 - count} tries remaining")
 
-                        is_password_false == True
+                return "login failed",None
 
                 break
 
