@@ -1,0 +1,3 @@
+Tellecaller : {'Education': 'plus two', 'Lagnguage': 'english'}
+
+python developer : {'Education': 'BCA', 'Programming Language': 'python', 'Communication': 'english'}

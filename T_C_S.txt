@@ -1,0 +1,2 @@
+
+full stack developer : {'degree': 'b-tech', 'language': 'Java', 'communication': 'enghish anf hindi', 'experince': 'intern'}
